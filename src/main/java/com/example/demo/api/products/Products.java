@@ -62,7 +62,7 @@ public class Products {
         List<Product> filteredByTitle = allProducts;
 
         if (title != null) {
-            filteredByTitle = filteredByTitle.stream().filter(p -> p.getTitle().toLowerCase().contains(title.toLowerCase())).toList();
+            filteredByTitle = filteredByTitle.stream().filter(p -> p.getTitle().toLowerCase().contains(title.toLowerCase()) || p.getDescription().toLowerCase().contains(title.toLowerCase())).toList();
         }
         
         List<Product> filteredByCategory = filteredByTitle;
